@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ContextMonitoringApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/asu_maroon</item>
+        <item name="colorPrimaryVariant">@color/asu_maroon</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/asu_gold</item>
+        <item name="colorSecondaryVariant">@color/asu_gold</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <style name="Theme.ContextMonitoringApp" parent="Base.Theme.ContextMonitoringApp" />
+</resources>
