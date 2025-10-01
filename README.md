@@ -10,6 +10,10 @@ Course Name: Mobile Computing
 
 Term: Fall 2025
 
+Generative AI Acknowledgment: Portions of the code in this project were generated with assistance from Gemini, an AI tool developed by Google. 
+Reference: https://gemini.google.com/
+* Estimated percentage of code influenced by Generative AI: 5%
+
 Project: **Project 1 - Context Monitoring App**
 
 # Writing Assignment
